@@ -1,0 +1,26 @@
+name: JZ
+options:
+  bundleIdPrefix: com.jz
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  JZ:
+    type: application
+    platform: iOS
+    sources: [JZ]
+    info:
+      path: JZ/Info.plist
+      properties:
+        CFBundleDisplayName: JZ
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSPhotoLibraryAddUsageDescription: "JZ يحتاج صلاحية لحفظ المقاطع في الاستوديو"
+        NSPhotoLibraryUsageDescription: "JZ يحتاج صلاحية لحفظ المقاطع في الاستوديو"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.jz.downloader
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.0"
+        CODE_SIGNING_ALLOWED: "NO"
